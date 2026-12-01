@@ -72,7 +72,7 @@ for i = 1:length(folders)
         if ~matfile_exist %if the .mat file does not exist, then run the PIV analysis
 
         if num_cylinders > 0
-            MASK = create_mask_emma(video_path, ROI, calibration, bucket_diam, num_cylinders); 
+            MASK = create_mask_by_draw(video_path, ROI, calibration, bucket_diam, num_cylinders); 
         end
 
         % Run PIV analysis
