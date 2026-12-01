@@ -277,16 +277,16 @@ for k = 1:size(u_filt,3)
     end
 
     % Vorticity
-    [curlz,~]= curl(X*calxy,Y*calxy,U*calu,V*calv);
+    [curlz,~]= curl(X*calxy,Y*calxy,U,V);
 
     % Shear rate
-    shear_rate(:,:,k) = plot.shear(X*calxy,Y*calxy,U*calu,V*calv);
+    shear_rate(:,:,k) = plot.shear(X*calxy,Y*calxy,U,V);
 
     % Strain rate magnitude
-    strain_rate(:,:,k) = plot.strain(X*calxy,Y*calxy,U*calu,V*calv);
+    strain_rate(:,:,k) = plot.strain(X*calxy,Y*calxy,U,V);
 
     % Divergence
-    diver(:,:,k) = divergence(X*calxy,Y*calxy,U*calu,V*calv);
+    diver(:,:,k) = divergence(X*calxy,Y*calxy,U,V);
 
     % SAVE %
     % Coordinates
